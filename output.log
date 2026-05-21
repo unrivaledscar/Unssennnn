@@ -25,3 +25,5 @@
  HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 1 ms
  HTTP  5/21/2026 11:49:51 AM ::1 GET /wp-content/themes/unseen/resources/assets/svg-sprite/arrow.svg
  HTTP  5/21/2026 11:49:51 AM ::1 Returned 404 in 11 ms
+ HTTP  5/21/2026 12:44:58 PM ::1 HEAD /projects/
+ HTTP  5/21/2026 12:44:58 PM ::1 Returned 200 in 62 ms
