@@ -1,0 +1,27 @@
+ INFO  Accepting connections at http://localhost:3000
+ HTTP  5/21/2026 11:48:33 AM ::1 GET /
+ HTTP  5/21/2026 11:48:33 AM ::1 Returned 200 in 23 ms
+ HTTP  5/21/2026 11:48:46 AM ::1 GET /wp-content/themes/unseen/public/images/svgsprite.svg
+ HTTP  5/21/2026 11:48:46 AM ::1 Returned 200 in 3 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 35 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/resources/assets/fonts/NeueMontreal-Regular.woff2
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 4 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-includes/css/classic-themes.min.css
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/public/css/style.css%3Fid=63f2ece398b534f2523b0748e42ffee1.css
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/public/scripts/manifest.js%3Fid=9660198a1386b5e4e515b7fa518fa84d
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/public/scripts/vendor.js%3Fid=4d3ac43b9e360f391febd63f910ddf0c
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/public/scripts/theme.js%3Fid=ddeecb32509137704fa301e3ef34c990
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/resources/assets/fonts/SaolDisplay-Light.woff2
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 21 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 22 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 25 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 18 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/resources/assets/fonts/SaolDisplay-LightItalic.woff2
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 43 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 13 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 76 ms
+ HTTP  5/21/2026 11:49:49 AM ::1 GET /wp-content/themes/unseen/public/images/svgsprite.svg
+ HTTP  5/21/2026 11:49:49 AM ::1 Returned 200 in 1 ms
+ HTTP  5/21/2026 11:49:51 AM ::1 GET /wp-content/themes/unseen/resources/assets/svg-sprite/arrow.svg
+ HTTP  5/21/2026 11:49:51 AM ::1 Returned 404 in 11 ms
